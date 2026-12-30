@@ -1,0 +1,70 @@
+Sections:
+	.init       type:code align:32
+	.text       type:code align:32
+	.ctors      type:rodata align:32
+	.rodata     type:rodata align:32
+	.data       type:data align:32
+	.bss        type:bss align:32
+	.sdata      type:data align:32
+	.sbss       type:bss align:32
+	.sdata2     type:rodata align:32
+
+trial/f_80032628.cpp:
+	.text       start:0x80032628 end:0x80032658
+
+trial/f_80045298.cpp:
+	.text       start:0x80045298 end:0x80045304
+
+trial/f_80053584.cpp:
+	.text       start:0x80053584 end:0x800535D0
+
+trial/f_800690e4.cpp:
+	.text       start:0x800690E4 end:0x8006910C
+
+trial/f_800835a8.cpp:
+	.text       start:0x800835A8 end:0x80083678
+
+trial/f_800e45a0.cpp:
+	.text       start:0x800E45A0 end:0x800E4614
+
+trial/f_800f2128.cpp:
+	.text       start:0x800F2128 end:0x800F2194
+
+trial/f_800f5dbc.cpp:
+	.text       start:0x800F5DBC end:0x800F5DF4
+
+trial/f_8010242c.cpp:
+	.text       start:0x8010242C end:0x801024A0
+
+trial/f_80102cbc.cpp:
+	.text       start:0x80102CBC end:0x80102D0C
+
+trial/f_80103164.cpp:
+	.text       start:0x80103164 end:0x80103250
+
+trial/f_8020f758.cpp:
+	.text       start:0x8020F758 end:0x8020F790
+
+trial/f_802220b4.cpp:
+	.text       start:0x802220B4 end:0x802220EC
+
+trial/f_80226b00.cpp:
+	.text       start:0x80226B00 end:0x80226BC8
+
+trial/f_80226cc0.cpp:
+	.text       start:0x80226CC0 end:0x80226D1C
+
+trial/f_80227274.cpp:
+	.text       start:0x80227274 end:0x802272F0
+
+trial/f_802347c0.cpp:
+	.text       start:0x802347C0 end:0x802347E0
+
+trial/f_8023d1a8.cpp:
+	.text       start:0x8023D1A8 end:0x8023D1D4
+
+trial/f_8023d8cc.cpp:
+	.text       start:0x8023D8CC end:0x8023D914
+
+trial/f_80279fc0.cpp:
+	.text       start:0x80279FC0 end:0x8027A02C

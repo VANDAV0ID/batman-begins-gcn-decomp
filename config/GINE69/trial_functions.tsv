@@ -1,0 +1,21 @@
+address	size	kind	status	name	source
+0x800690E4	40	integer	matched	XCtrlAbility::SetNotificationFlag(signed char)	src/trial/SetNotificationFlag.cpp
+0x8023D1A8	44	integer	matched	EXMemBlock::AlignText(void) const	src/trial/AlignText.cpp
+0x80032628	48	integer	matched	XEnemyAI::GetUnblockableAttackAnimation(unsigned long)	src/trial/GetUnblockableAttackAnimation.cpp
+0x800F5DBC	56	integer	matched	XItemHandler_Hero::CheckLineSegBack(void)	src/trial/CheckLineSegBack.cpp
+0x8023D8CC	72	integer	matched	EXMemHeap::_FindFirstFree(unsigned int)	src/trial/FindFirstFree.cpp
+0x80045298	108	integer	matched	XEnemyAIGeneric::GetBlockSwitchPoseChance(signed char)	src/trial/GetBlockSwitchPoseChance.cpp
+0x802347C0	32	float	matched	EXItemPhysics::BoundsCentre(float) const	src/trial/BoundsCentre.cpp
+0x8020F758	56	float	matched	EXItemAnimator::FrameRate60(void) const	src/trial/FrameRate60.cpp
+0x80102CBC	80	float	matched	XItemHandler_Hero::AngleToInt(float)	src/trial/AngleToInt.cpp
+0x80226CC0	92	float	matched	EXItemCtrl::UpdateBlendFracs(float)	src/trial/UpdateBlendFracs.cpp
+0x8010242C	116	float	matched	XItemHandler_Hero::SetupStrafeDepths(void)	src/trial/SetupStrafeDepths.cpp
+0x802220B4	56	calls	matched	EXItemAnimator_Script::GetGeoObject(void) const	src/trial/GetGeoObject.cpp
+0x80053584	76	calls	matched	XHealthInterface::IncHealth(long)	src/trial/IncHealth.cpp
+0x80279FC0	108	calls	matched	EXString::EXString(char *)	src/trial/EXString_ctor.cpp
+0x80227274	124	calls	matched	EXItemCtrl_Anim::~EXItemCtrl_Anim(void)	src/trial/EXItemCtrl_Anim_dtor.cpp
+0x800835A8	208	calls	matched	XString::CopyString(unsigned short *, long, long)	src/trial/CopyString.cpp
+0x800F2128	108	mixed	matched	XItemHandler_Hero::DoCeiling(void)	src/trial/DoCeiling.cpp
+0x800E45A0	116	mixed	matched	XItemHandler_Hero::DoLandSound(void)	src/trial/DoLandSound.cpp
+0x80226B00	200	mixed	matched	EXItemCtrlStack::UpdateFlushStack(void)	src/trial/UpdateFlushStack.cpp
+0x80103164	236	mixed	matched	XItemHandler_Hero::SetupRoll(void)	src/trial/SetupRoll.cpp

@@ -1,0 +1,9 @@
+object: sys/main.dol
+hash: 24a6c60d79fba6950fa806e777f3a9c89b1667a1
+name: main
+symbols: config/GINE69/symbols.txt
+splits: config/GINE69/splits.txt
+mw_comment_version: 10
+symbols_known: true
+fill_gaps: false
+quick_analysis: true

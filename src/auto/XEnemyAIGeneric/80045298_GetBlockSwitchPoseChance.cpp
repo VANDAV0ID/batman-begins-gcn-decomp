@@ -1,0 +1,117 @@
+// @match GetBlockSwitchPoseChance__15XEnemyAIGenericSc
+// 0x80045298, 108 bytes: XEnemyAIGeneric::GetBlockSwitchPoseChance(signed char)
+struct XEnemyAIGeneric;
+struct XEnemyAIGeneric_base {
+    char pad_0[0x562];
+    unsigned char m_562;
+    unsigned char m_563;
+    char pad_564[0x3C];
+    virtual void vf_008(void);
+    virtual void vf_00C(void);
+    virtual void vf_010(void);
+    virtual void vf_014(void);
+    virtual void vf_018(void);
+    virtual void vf_01C(void);
+    virtual void vf_020(void);
+    virtual void vf_024(void);
+    virtual void vf_028(void);
+    virtual void vf_02C(void);
+    virtual void vf_030(void);
+    virtual void vf_034(void);
+    virtual void vf_038(void);
+    virtual void vf_03C(void);
+    virtual void vf_040(void);
+    virtual void vf_044(void);
+    virtual void vf_048(void);
+    virtual void vf_04C(void);
+    virtual void vf_050(void);
+    virtual void vf_054(void);
+    virtual void vf_058(void);
+    virtual void vf_05C(void);
+    virtual void vf_060(void);
+    virtual void vf_064(void);
+    virtual void vf_068(void);
+    virtual void vf_06C(void);
+    virtual void vf_070(void);
+    virtual void vf_074(void);
+    virtual void vf_078(void);
+    virtual void vf_07C(void);
+    virtual void vf_080(void);
+    virtual void vf_084(void);
+    virtual void vf_088(void);
+    virtual void vf_08C(void);
+    virtual void vf_090(void);
+    virtual void vf_094(void);
+    virtual void vf_098(void);
+    virtual void vf_09C(void);
+    virtual void vf_0A0(void);
+    virtual void vf_0A4(void);
+    virtual void vf_0A8(void);
+    virtual void vf_0AC(void);
+    virtual void vf_0B0(void);
+    virtual void vf_0B4(void);
+    virtual void vf_0B8(void);
+    virtual void vf_0BC(void);
+    virtual void vf_0C0(void);
+    virtual void vf_0C4(void);
+    virtual void vf_0C8(void);
+    virtual void vf_0CC(void);
+    virtual void vf_0D0(void);
+    virtual void vf_0D4(void);
+    virtual void vf_0D8(void);
+    virtual void vf_0DC(void);
+    virtual void vf_0E0(void);
+    virtual void vf_0E4(void);
+    virtual void vf_0E8(void);
+    virtual void vf_0EC(void);
+    virtual void vf_0F0(void);
+    virtual void vf_0F4(void);
+    virtual void vf_0F8(void);
+    virtual void vf_0FC(void);
+    virtual void vf_100(void);
+    virtual void vf_104(void);
+    virtual void vf_108(void);
+    virtual void vf_10C(void);
+    virtual void vf_110(void);
+    virtual void vf_114(void);
+    virtual void vf_118(void);
+    virtual void vf_11C(void);
+    virtual void vf_120(void);
+    virtual void vf_124(void);
+    virtual void vf_128(void);
+    virtual void vf_12C(void);
+    virtual void vf_130(void);
+    virtual void vf_134(void);
+    virtual void vf_138(void);
+    virtual void vf_13C(void);
+    virtual void vf_140(void);
+    virtual void vf_144(void);
+    virtual void vf_148(void);
+    virtual void vf_14C(void);
+    virtual void vf_150(void);
+    virtual void vf_154(void);
+    virtual void vf_158(void);
+    virtual void vf_15C(void);
+    virtual void vf_160(void);
+    virtual void vf_164(void);
+    virtual void vf_168(void);
+    virtual void vf_16C(void);
+    virtual void vf_170(void);
+    virtual long GetBlockingHeight(void);
+};
+struct XEnemyAIGeneric : XEnemyAIGeneric_base {
+    unsigned char GetBlockSwitchPoseChance(signed char);
+};
+unsigned char XEnemyAIGeneric::GetBlockSwitchPoseChance(signed char a1) {
+    unsigned long v1;
+    signed char v2;
+    v1 = GetBlockingHeight() ^ 2;
+    v2 = v1 == 0;
+    if (v2 == a1) {
+        return 100;
+    }
+    if (v2 == 0) {
+        return m_563;
+    }
+    return m_562;
+}

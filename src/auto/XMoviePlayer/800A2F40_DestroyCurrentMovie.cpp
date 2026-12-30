@@ -1,0 +1,79 @@
+// @match DestroyCurrentMovie__12XMoviePlayer
+// 0x800A2F40, 116 bytes: XMoviePlayer::DestroyCurrentMovie(void)
+struct XMoviePlayer;
+struct XMoviePlayer_base {
+    char pad_0[0x168];
+    virtual void vf_008(void);
+    virtual void vf_00C(void);
+    virtual void vf_010(void);
+    virtual void vf_014(void);
+    virtual void vf_018(void);
+    virtual void vf_01C(void);
+    virtual void vf_020(void);
+    virtual void vf_024(void);
+    virtual void vf_028(void);
+    virtual void vf_02C(void);
+    virtual void vf_030(void);
+    virtual void vf_034(void);
+    virtual void vf_038(void);
+    virtual void vf_03C(void);
+    virtual void vf_040(void);
+    virtual void vf_044(void);
+    virtual void vf_048(void);
+    virtual void vf_04C(void);
+    virtual void vf_050(void);
+    virtual void vf_054(void);
+    virtual void vf_058(void);
+    virtual void vf_05C(void);
+    virtual void vf_060(void);
+    virtual void vf_064(void);
+    virtual void vf_068(void);
+    virtual void vf_06C(void);
+    virtual void vf_070(void);
+    virtual void vf_074(void);
+    virtual void vf_078(void);
+    virtual void vf_07C(void);
+    virtual void vf_080(void);
+    virtual void vf_084(void);
+    virtual void vf_088(void);
+    virtual void vf_08C(void);
+    virtual void vf_090(void);
+    virtual void vf_094(void);
+    virtual void vf_098(void);
+    virtual void vf_09C(void);
+    virtual void vf_0A0(void);
+    virtual void vf_0A4(void);
+    virtual void vf_0A8(void);
+    virtual void vf_0AC(void);
+    virtual void vf_0B0(void);
+    virtual void vf_0B4(void);
+    virtual void vf_0B8(void);
+    virtual void vf_0BC(void);
+    virtual void vf_0C0(void);
+    virtual void vf_0C4(void);
+    virtual void MovieClose(void);
+};
+struct XMoviePlayer : XMoviePlayer_base {
+    void DestroyCurrentMovie(void);
+    void DestroySubtitleInfo(void);
+    char pad_16C[0x40];
+    unsigned char m_1AC;
+    unsigned char m_1AD;
+    char pad_1AE[0x2];
+    unsigned long m_1B0;
+    float m_1B4;
+    float m_1B8;
+    unsigned long m_1BC;
+};
+void XMoviePlayer::DestroyCurrentMovie(void) {
+    if (m_1AC) {
+        MovieClose();
+    }
+    m_1AC = 0;
+    m_1AD = 0;
+    m_1B0 = 0;
+    m_1B4 = 0.0f;
+    m_1BC = 0;
+    m_1B8 = 0.0f;
+    DestroySubtitleInfo();
+}

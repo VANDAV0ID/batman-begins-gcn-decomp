@@ -1,0 +1,192 @@
+// @match User48__21XGameSideInstructionsP14EXFinalCompileP15XGameScriptMain
+// 0x801408A8, 168 bytes: XGameSideInstructions::User48(EXFinalCompile *, XGameScriptMain *)
+struct EXFinalCompile;
+struct S_v1;
+struct S_v3;
+struct XGameScriptMain;
+struct XGameSideInstructions;
+struct XTrigger;
+struct EXFinalCompile {
+    unsigned char m_0;
+};
+struct S_v1_base {
+    char pad_0[0x4];
+    virtual void vf_008(void);
+    virtual void vf_00C(void);
+    virtual void vf_010(void);
+    virtual void vf_014(void);
+    virtual void vf_018(void);
+    virtual void vf_01C(void);
+    virtual void vf_020(void);
+    virtual void vf_024(void);
+    virtual void vf_028(void);
+    virtual void vf_02C(void);
+    virtual void vf_030(void);
+    virtual void vf_034(void);
+    virtual void vf_038(void);
+    virtual void vf_03C(void);
+    virtual void vf_040(void);
+    virtual void vf_044(void);
+    virtual void vf_048(void);
+    virtual void vf_04C(void);
+    virtual void vf_050(void);
+    virtual void vf_054(void);
+    virtual void vf_058(void);
+    virtual void vf_05C(void);
+    virtual void vf_060(void);
+    virtual void vf_064(void);
+    virtual void vf_068(void);
+    virtual void vf_06C(void);
+    virtual void vf_070(void);
+    virtual void vf_074(void);
+    virtual void vf_078(void);
+    virtual void vf_07C(void);
+    virtual void vf_080(void);
+    virtual void vf_084(void);
+    virtual void vf_088(void);
+    virtual void vf_08C(void);
+    virtual void vf_090(void);
+    virtual void vf_094(void);
+    virtual void vf_098(void);
+    virtual void vf_09C(void);
+    virtual void vf_0A0(void);
+    virtual void vf_0A4(void);
+    virtual void vf_0A8(void);
+    virtual void vf_0AC(void);
+    virtual void vf_0B0(void);
+    virtual void vf_0B4(void);
+    virtual void vf_0B8(void);
+    virtual void vf_0BC(void);
+    virtual void vf_0C0(void);
+    virtual void vf_0C4(void);
+    virtual void vf_0C8(void);
+    virtual void vf_0CC(void);
+    virtual void vf_0D0(void);
+    virtual void vf_0D4(void);
+    virtual void vf_0D8(void);
+    virtual void vf_0DC(void);
+    virtual void vf_0E0(void);
+    virtual void vf_0E4(void);
+    virtual void vf_0E8(void);
+    virtual void vf_0EC(void);
+    virtual void vf_0F0(void);
+    virtual void vf_0F4(void);
+    virtual void vf_0F8(void);
+    virtual void vf_0FC(void);
+    virtual void vf_100(void);
+    virtual void vf_104(void);
+    virtual void vf_108(void);
+    virtual void vf_10C(long);
+};
+struct S_v1 : S_v1_base {
+    char pad_8[0x438];
+    unsigned long m_440;
+};
+struct S_v3_base {
+    char pad_0[0x4];
+    virtual void vf_008(void);
+    virtual void vf_00C(void);
+    virtual void vf_010(void);
+    virtual void vf_014(void);
+    virtual void vf_018(void);
+    virtual void vf_01C(void);
+    virtual void vf_020(void);
+    virtual void vf_024(void);
+    virtual void vf_028(void);
+    virtual void vf_02C(void);
+    virtual void vf_030(void);
+    virtual void vf_034(void);
+    virtual void vf_038(void);
+    virtual void vf_03C(void);
+    virtual void vf_040(void);
+    virtual void vf_044(void);
+    virtual void vf_048(void);
+    virtual void vf_04C(void);
+    virtual void vf_050(void);
+    virtual void vf_054(void);
+    virtual void vf_058(void);
+    virtual void vf_05C(void);
+    virtual void vf_060(void);
+    virtual void vf_064(void);
+    virtual void vf_068(void);
+    virtual void vf_06C(void);
+    virtual void vf_070(void);
+    virtual void vf_074(void);
+    virtual void vf_078(void);
+    virtual void vf_07C(void);
+    virtual void vf_080(void);
+    virtual void vf_084(void);
+    virtual void vf_088(void);
+    virtual void vf_08C(void);
+    virtual void vf_090(void);
+    virtual void vf_094(void);
+    virtual void vf_098(void);
+    virtual void vf_09C(void);
+    virtual void vf_0A0(void);
+    virtual void vf_0A4(void);
+    virtual void vf_0A8(void);
+    virtual void vf_0AC(void);
+    virtual void vf_0B0(void);
+    virtual void vf_0B4(void);
+    virtual void vf_0B8(void);
+    virtual void vf_0BC(void);
+    virtual void vf_0C0(void);
+    virtual void vf_0C4(void);
+    virtual void vf_0C8(void);
+    virtual void vf_0CC(void);
+    virtual void vf_0D0(void);
+    virtual void vf_0D4(void);
+    virtual void vf_0D8(void);
+    virtual void vf_0DC(void);
+    virtual void vf_0E0(void);
+    virtual void vf_0E4(void);
+    virtual void vf_0E8(void);
+    virtual void vf_0EC(void);
+    virtual void vf_0F0(void);
+    virtual void vf_0F4(void);
+    virtual void vf_0F8(void);
+    virtual void vf_0FC(void);
+    virtual void vf_100(void);
+    virtual void vf_104(void);
+    virtual void vf_108(void);
+    virtual void vf_10C(long);
+};
+struct S_v3 : S_v3_base {
+};
+struct XGameScriptMain {
+    char pad_0[0x70];
+    XTrigger *m_70;
+    char pad_74[0x18];
+    unsigned long m_8C;
+    char pad_90[0x87];
+    unsigned char m_117;
+    char pad_118[0xE1];
+    signed char m_1F9;
+};
+struct XGameSideInstructions {
+    unsigned char User48(EXFinalCompile *, XGameScriptMain *);
+    long CheckEnemy(XTrigger *);
+    char pad_0[0xB];
+    unsigned char m_B;
+};
+unsigned char XGameSideInstructions::User48(EXFinalCompile *a1, XGameScriptMain *a2) {
+    S_v1 *v1;
+    long v2;
+    S_v3 *v3;
+    a2->m_117 = m_B;
+    if (CheckEnemy(a2->m_70)) {
+        if (a2->m_117) {
+            v1 = (S_v1 *)a2->m_8C;
+            v2 = 1;
+            if ((v1->m_440 & 1024) == 0) {
+                v2 = 0;
+            }
+            a2->m_1F9 = v2;
+            v1->vf_10C(1);
+        } else {
+            v3 = (S_v3 *)a2->m_8C;
+            v3->vf_10C(a2->m_1F9);
+        }
+    }
+    return a1->m_0;
+}

@@ -1,0 +1,24 @@
+# Game files and everything derived from them: never commit these
+/sys/
+/files/
+/_movies/
+/lang/
+*.dol
+*.elf
+*.rel
+*.iso
+*.gcm
+*.rvz
+*.ciso
+*.bnr
+*.tpl
+*.dmp
+Filelist.*
+
+# Compilers, downloads and generated output
+/build/
+/release/
+*.o
+*.exe
+*.dll
+__pycache__/

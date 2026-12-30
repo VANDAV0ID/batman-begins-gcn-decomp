@@ -1,0 +1,38 @@
+// @match DoInterrogateAnswer__17XItemHandler_Hero
+// 0x800F1094, 136 bytes: XItemHandler_Hero::DoInterrogateAnswer(void)
+struct XEnemyInterrogation;
+struct XItem;
+struct XItemHandler_Hero;
+struct XItemHandler_Player;
+struct XEnemyInterrogation {
+    long GetStillTalking(void);
+};
+struct XItemHandler_Hero {
+    void DoInterrogateAnswer(void);
+    void SetInterrogatePos(void);
+    void RepositionEnemy(void);
+    long GetEnemyAI(XItem *);
+    void SetupInterrogateAnswerToIdle(void);
+    char pad_0[0x904];
+    unsigned long m_904;
+    char pad_908[0x8F4];
+    XItem *m_11FC;
+};
+struct XItemHandler_Player {
+    long DoBtnCheck(void);
+    void DoContextButtons(unsigned long);
+};
+void XItemHandler_Hero::DoInterrogateAnswer(void) {
+    long v1;
+    SetInterrogatePos();
+    RepositionEnemy();
+    ((XItemHandler_Player *)this)->DoContextButtons(((XItemHandler_Player *)this)->DoBtnCheck());
+    v1 = GetEnemyAI(m_11FC);
+    if (v1 != 0 && ((XEnemyInterrogation *)(v1 + 1356))->GetStillTalking() == 0) {
+        SetupInterrogateAnswerToIdle();
+    }
+    if (m_904 <= 19) {
+        return;
+    }
+    SetupInterrogateAnswerToIdle();
+}
