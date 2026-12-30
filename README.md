@@ -12,6 +12,8 @@ A work-in-progress matching decompilation of *Batman Begins* for the Nintendo Ga
 | Libraries and unnamed code | 0 of 1,316 (not attempted) | 0 |
 
 Small functions are mostly done and large ones mostly are not, which is why the function count is so far ahead of the byte count.
+All 6,621 functions were recompiled and relinked together with the rest of the original code on 30 December 2026. The result was byte-identical to the game's `main.dol`.
+
 [PROGRESS.md](PROGRESS.md) lists the state by class and size, and which functions are left.
 
 ## What this is, and what it is not
@@ -24,7 +26,7 @@ Small functions are mostly done and large ones mostly are not, which is why the 
 
 ## Compiler
 
-SN Systems ProDG for GameCube 3.9.3 (GCC 2.95.3, `SN BUILD v1.76`) with
+The tools use SN Systems ProDG for GameCube 3.9.3 (GCC 2.95.3, `SN BUILD v1.76`). Four older versions gave the same code in early tests, so the developers' exact version is not known. The options are
 
 ```
 -O2 -fno-exceptions -fno-rtti -fvtable-thunks -mps-float
